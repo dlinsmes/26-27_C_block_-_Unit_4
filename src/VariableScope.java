@@ -59,8 +59,8 @@ public class VariableScope {
         //affect the original values where the variables were declared
         System.out.println(a + " " + b + " " + c + " " + d);
 
-        //DIFFERENT FOR ARRAYS - they DO get changed if you pass an array into a method
-        //and the method changes the array
+        //DIFFERENT FOR ARRAYS -  DO get changed if you pass an array into a method
+        //and the method modifies the array
         System.out.println(n[0] + " before blah");
         blah2(n);
         System.out.println(n[0] + " after blah");
