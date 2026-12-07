@@ -27,7 +27,7 @@ public class Recursion {
 
         //recursive methods can be slower
         // -each recursive call to fibR requires 2 other calls to fibR to finish
-        for (int i = 1; i <=50; i++) {
+        for (int i = 1; i <= 50; i++) {
             System.out.print(fibR(i) + " ");
         }
 
