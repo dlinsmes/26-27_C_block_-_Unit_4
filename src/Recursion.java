@@ -61,8 +61,7 @@ public class Recursion {
     //-IMPORTANT - eventually the recursive calls need to stop
     //(like how loops need to stop, otherwise they're infinite)
     // 2^3 = 2 * 2 * 2
-    // 2^2 = 2 * 2
-    // 2^3 = 2 * 2^2
+    //     = 2 * 2^2
     // 2^2 = 2 * 2^1
     // 2^1 = 2 * 2^0
     // 2^0 = 1
@@ -72,14 +71,17 @@ public class Recursion {
     //-the base case is the simplest form of the problem
     //(for exponents, it's when the power is 0 bc
     //anything raised to the 0th power is 1
-
+    //-the recursive case is any case that's more complex than the base case
+    //that works by completing one small portion of the problem and making a
+    //method call to itself that slightly reduces the larger problem
+    //and works toward the base case
 
     //ex: expR(2, 4) will evaluate as
     //    2 * expR(2, 3)
-    //        expR(2, 3) = 2 * expR(2, 2)
-    //                         expR(2, 2) = 2 * expR(2, 1)
-    //                                          expR(2, 1) = 2 * expR(2, 0)
-    //                                                           expR(2, 0) = 1
+    //        = 2 * expR(2, 2)
+    //              = 2 * expR(2, 1)
+    //                    = 2 * expR(2, 0)
+    //                          = 1
     public static int expRecursive(int base, int pow) {
         //base case - any base raised to the 0th is 1
         if (pow == 0) {
