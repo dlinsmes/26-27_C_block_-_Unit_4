@@ -147,7 +147,8 @@ public class Recursion {
             return fibR(n-1) + fibR(n-2);
     }
 
-    //try to write an equivalent method that doesn't use recursion and uses a loop instead
+    //sometimes recursive methods are easier to write and understand than the loop equivalent
+    //-write an equivalent method that doesn't use recursion and uses a loop instead
     public static int fibL(int n) {
         int prev2 = 0;
         int prev1 = 0;
