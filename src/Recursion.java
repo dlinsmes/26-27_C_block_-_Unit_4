@@ -7,6 +7,8 @@ public class Recursion {
         System.out.println(exponent(12, 0));
 
         System.out.println(exponent(2, 10));
+
+        //infinitely recursive
         //hi();
 
         System.out.println("2^0: " + expRecursive(2, 0));
